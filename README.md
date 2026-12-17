@@ -1,12 +1,14 @@
 # Reemplazo de Lautaro Di Lollo · pepinalytics
 
+**[Leer el hilo de pepinalytics en X](https://x.com/pepinalytics/status/2133407916363313476)**
+
 **Pregunta:** si Boca tuviera que reemplazar a Lautaro Di Lollo, ¿qué centrales podrían cubrir su rol?
 
 Primera entrega: Di Lollo (Boca, Liga Profesional 2026, Apertura + Clausura con playoffs) vs. Gustavo Gómez (Palmeiras, Brasileirão Série A 2026).
 
 ## Estado
 
-### Pieza «¿Quién reemplaza a Di Lollo?» (SofaScore, en curso)
+### Pieza «¿Quién reemplaza a Di Lollo?» (SofaScore) · Publicada
 
 La pieza sigue la estructura del hilo de Sudanalytics sobre el reemplazo de Pol Fernández (nov. 2020). **El 15/12/2026 se regeneraron los 33 PNG y los 2 CSV, se corrigieron los rótulos del 1 vs 1 y se armó el [borrador del hilo de X](reports/pieza/hilo_BORRADOR.md).** El 16/12 se separaron el ranking y el mapa en dos tuits y se incorporó la portada al tuit 1. En `reports/pieza/` hay 38 PNG y 3 CSV, incluidas las tres salidas del análisis de sensibilidad (06). El [hilo final](reports/pieza/hilo.md) tiene 33 tuits y recorre la búsqueda de un titular, los compañeros, las dispersiones, el ranking, Europa, la selección y los radares, la sensibilidad del ranking, las conclusiones y las advertencias.
 
@@ -92,13 +94,13 @@ La pieza sigue la estructura del hilo de Sudanalytics sobre el reemplazo de Pol 
 - **Hilo de X.** Se verificaron los 33 tuits en orden. Se contó el texto de cada cita, incluida la numeración y los saltos de línea. El más largo es el 31, con 276 caracteres. Los 30 adjuntos existen y abren correctamente, con un máximo de 2 por tuit. El 30 contiene la lectura futbolística y el 33 cierra con lo aprendido.
   - Se cotejaron las cifras con el [CSV de origen](data/origen/candidatos_di_lollo_graficos.csv), el [rol](data/origen/central_para_boca.yaml), los [resultados de sensibilidad](reports/pieza/06_sensibilidad.csv) y los metadatos de los gráficos de 06. Los 212 podios coincidentes sobre 1.000 simulaciones equivalen al 21,2 %. Los datos externos confirmados por el autor se trataron por separado.
   - El hilo incluye las dos grillas y fichas individuales de los 8 elegidos en orden de ranking y de Gómez como mención. Los 7 descartados aparecen solo en la grilla del resto y sus justificaciones van en los tuits 25 y 26.
-  - **Vista móvil.** Se revisaron la portada, el ranking simple, el mapa de percentiles y las dos imágenes de sensibilidad a 390 px de ancho. Cada tuit de 03, 03b y 06 con imagen lleva un solo adjunto. Conviene ampliar para leer las notas al pie y los valores del mapa. Falta revisar la vista previa en X.
+  - **Vista móvil.** Se revisaron la portada, el ranking simple, el mapa de percentiles y las dos imágenes de sensibilidad a 390 px de ancho. Cada tuit de 03, 03b y 06 con imagen lleva un solo adjunto. Conviene ampliar para leer las notas al pie y los valores del mapa.
 - **Correcciones aprobadas.** Se contrastaron estas tres líneas con el CSV de origen. Los demás pasajes de los textos finales se conservaron sin cambios.
   - [Tuit 31, línea 267](reports/pieza/hilo.md#L267). La Liga incluye 8 registros de 25/26 y 1 de 26/27 (Boselli). Hay una temporada principal por jugador, pero en esa liga figuran dos.
   - [Conclusiones, línea 239](reports/pieza/05_conclusiones.md#L239). De los 4 compañeros, Costa (1650 min) y Pellegrino (923) superan los 900 minutos. Herrera (802) y Figal (630) quedan por debajo.
   - [Conclusiones, línea 256](reports/pieza/05_conclusiones.md#L256). Con 0 errores, el percentil es 81,8 en la LPF. En el CSV va de 61,0 en Colombia a 92,6 en el Brasileirão.
 - **Dos precisiones de método pendientes de revisión.** En la [línea 44](reports/pieza/05_conclusiones.md#L44), las métricas se estandarizan por liga y el percentil del score bruto se obtiene contra el grupo completo. En la [línea 202](reports/pieza/05_conclusiones.md#L202), el 7 de Martínez Quarta es el puesto equivalente en el CSV vigente. Su campo `rank` está vacío.
-- **Próximo paso.** Revisar el primer conjunto de archivos de la pieza con `git diff --cached --stat` y `git diff --cached`. El commit queda pendiente de aprobación. Para subir la entrega hay que confirmar el repositorio remoto. También queda pendiente la vista previa en X.
+- **Cierre de la publicación.** El [commit `b7f189a`](https://github.com/PepiGercek/Lautaro_Di_Lollo/commit/b7f189af9252b7105cb0b1c74da9c8164587019d) conserva los textos, los gráficos y los datos de la entrega. Para consultar la pieza, usá el enlace a X al inicio de este README.
 
 Para comparar los textos desde la raíz en PowerShell, usá `git diff --no-index`. Funciona también en una carpeta sin repositorio Git. El código de salida 1 indica que los archivos difieren.
 
