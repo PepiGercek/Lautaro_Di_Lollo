@@ -1,0 +1,95 @@
+# Configuración de la pieza "¿Quién reemplaza a Di Lollo?" (dispersiones).
+# Editable: pares de métricas, cantidad de jugadores por gráfico, títulos y explicaciones.
+# Las columnas son las del CSV de origen (SofaScore, por 90 o porcentaje).
+# Para elegir "los mejores" de cada par se usa la columna pct_<columna> (percentil en su liga).
+# x_ayuda / y_ayuda: qué mide cada eje, en lenguaje simple. Se imprimen debajo del subtítulo.
+
+csv = "data/origen/candidatos_di_lollo_graficos.csv"
+salida = "reports/pieza"
+top_n = 50                      # candidatos por gráfico (los mejores en ese par)
+titulo_pieza = "¿Quién reemplaza a Di Lollo?"
+minutos_minimos = 900           # mínimo del grupo de comparación en el origen; los compañeros por debajo llevan *
+
+[ranking]                       # parte 3: tabla (src/pieza_ranking.py)
+rol = "data/origen/central_para_boca.yaml"   # métricas, categorías y pesos del score
+top = 15                        # candidatos que muestra la tabla (rank 1 a top)
+incluir_excluidos = true        # excluidos por scouting con rank_equivalente <= top, intercalados en gris
+seleccion = "config/seleccion.toml"          # decisiones del autor; las "mencion" van debajo de Di Lollo
+
+[europa]                        # sección "Alternativas en Europa", entre la lista y la selección (src/pieza_europa.py)
+titulo = "Alternativas en Europa"
+ligas = ["Premier League", "La Liga", "Bundesliga", "Serie A", "Ligue 1", "Liga Portugal",
+         "Eredivisie", "Belgian Pro League", "La Liga 2"]    # columna league (liga de las métricas)
+estados = ["candidato", "excluido_scouting", "seguimiento"]  # excluidos y seguimiento van con * y en gris
+x = "accurateLongBalls_p90"
+x_label = "Pases largos precisos / 90"
+x_ayuda = "pases largos que llegan a un compañero, cada 90 minutos."
+y = "aerialDuelsWon_p90"
+y_label = "Duelos aéreos ganados / 90"
+y_ayuda = "duelos con la pelota por arriba que gana, cada 90 minutos."
+
+[radares]                     # parte 5: radares vs. Di Lollo (src/pieza_radares.py)
+decisiones = ["elegido", "excluido", "mencion"]   # de seleccion.toml: a quiénes se les hace radar
+color_candidato = "#FFCF10"     # amarillo Boca al 40 % de opacidad. Di Lollo va en azul al 35 %.
+resumen = true                  # además, grillas: una con los elegidos y otra con el resto
+
+[[par]]
+clave = "aereo"
+titulo = "Juego aéreo"
+x = "aerialDuelsWon_p90"
+x_label = "Duelos aéreos ganados / 90"
+x_ayuda = "duelos con la pelota por arriba que gana, cada 90 minutos."
+y = "aerialDuelsWonPercentage"
+y_label = "Duelos aéreos ganados, %"
+y_ayuda = "de todos los duelos aéreos que disputa, qué porcentaje gana."
+
+[[par]]
+clave = "largos"
+titulo = "Pases largos"
+x = "accurateLongBalls_p90"
+x_label = "Pases largos precisos / 90"
+x_ayuda = "pases largos que llegan a un compañero, cada 90 minutos."
+y = "accurateLongBallsPercentage"
+y_label = "Pases largos precisos, %"
+y_ayuda = "de todos los pases largos que intenta, qué porcentaje llega a un compañero."
+
+[[par]]
+clave = "salida"
+titulo = "Salida"
+x = "accurateFinalThirdPasses_p90"
+x_label = "Pases precisos al último tercio / 90"
+x_ayuda = "pases que llegan a un compañero en el tercio de ataque de la cancha, cada 90 minutos."
+y = "accuratePassesPercentage"
+y_label = "Pases precisos, %"
+y_ayuda = "de todos los pases que intenta (cortos y largos), qué porcentaje llega a un compañero."
+
+[[par]]
+clave = "area"
+titulo = "Defensa del área"
+x = "clearances_p90"
+x_label = "Despejes / 90"
+x_ayuda = "veces que aleja la pelota de la zona de peligro, sin buscar a un compañero, cada 90 minutos."
+y = "interceptions_p90"
+y_label = "Intercepciones / 90"
+y_ayuda = "pases del rival que corta antes de que lleguen a destino, cada 90 minutos."
+
+[[par]]
+clave = "duelos"
+titulo = "Duelos"
+x = "tackles_p90"
+x_label = "Entradas / 90"
+x_ayuda = "intentos de quitarle la pelota a un rival que la tiene, cada 90 minutos."
+y = "blockedShots_p90"
+y_label = "Remates bloqueados / 90"
+y_ayuda = "remates del rival que tapa con el cuerpo antes de que lleguen al arco, cada 90 minutos."
+
+[[par]]
+clave = "uno_vs_uno"
+titulo = "1 vs 1"
+x = "dribbledPast_p90"
+x_label = "Veces regateado / 90 (menos es mejor →)"
+x_ayuda = "veces que un rival lo pasa en el mano a mano, cada 90 minutos. Menos es mejor."
+invertir_x = true               # el eje va de mayor a menor: arriba a la derecha sigue siendo lo mejor
+y = "groundDuelsWonPercentage"
+y_label = "Duelos en el piso ganados, %"
+y_ayuda = "la contraparte de los duelos aéreos: mano a mano con la pelota al ras del piso (defendiendo o con la pelota), qué porcentaje gana."

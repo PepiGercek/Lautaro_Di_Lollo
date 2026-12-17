@@ -1,0 +1,152 @@
+﻿puesto_original,sofascore_id,jugador,club_actual,liga,temporada,minutos_liga,score_original,simulaciones,con_score,veces_top3,pct_top3,veces_top10,pct_top10,spearman_mediana_global
+1,1110289,Alan Barrionuevo,Tigre,Argentina Liga Profesional,2026,2745,77.8,1000,1000,819,81.9,973,97.3,0.9354295938802981
+2,871788,Francisco Álvarez,Argentinos Juniors,Argentina Liga Profesional,2026,3100,74.8,1000,1000,441,44.1,783,78.3,0.9354295938802981
+3,982552,Federico Pereira,CD Toluca,Mexico LigaMX Apertura,2026,1395,74.8,1000,1000,615,61.5,999,99.9,0.9354295938802981
+4,1807930,Clever Ferreira,Atlético Tucumán,Argentina Liga Profesional,2026,2003,73.1,1000,1000,333,33.3,683,68.3,0.9354295938802981
+5,940611,Manuel Capasso,Atlas FC,Mexico LigaMX Clausura,25/26,1710,72.3,1000,1000,15,1.5,784,78.4,0.9354295938802981
+6,978518,Jackson Porozo,Club Tijuana,Mexico LigaMX Apertura,2026,1440,71.6,1000,1000,33,3.3,638,63.8,0.9354295938802981
+7,925127,Anderson Angulo,Deportes Tolima,Colombia Primera A Apertura,2026,2085,70.2,1000,1000,0,0.0,435,43.5,0.9354295938802981
+8,1218007,Kevin Jappert,Barracas Central,Argentina Liga Profesional,2026,1528,70.1,1000,1000,138,13.8,482,48.2,0.9354295938802981
+9,995299,Jermein Peña,Junior Barranquilla,Colombia Primera A Apertura,2026,2842,69.9,1000,1000,4,0.4,396,39.6,0.9354295938802981
+10,881215,Nahuel Ferraresi,Botafogo,Brasileirão Série A,2026,2477,69.1,1000,1000,117,11.7,423,42.3,0.9354295938802981
+11,1161819,Santiago Núñez,Estudiantes de La Plata,Argentina Liga Profesional,2026,1573,69.0,1000,1000,8,0.8,299,29.9,0.9354295938802981
+12,819093,Danilo Arboleda,San Lorenzo,Argentina Liga Profesional,2026,2545,68.7,1000,1000,135,13.5,416,41.6,0.9354295938802981
+13,286231,Stiven Barreiro,Millonarios,Colombia Primera A Apertura,2026,1958,68.0,1000,1000,9,0.9,251,25.1,0.9354295938802981
+14,1066212,Moises Mosquera,Sporting Kansas City,Mexico LigaMX Clausura,25/26,1188,67.8,1000,1000,4,0.4,226,22.6,0.9354295938802981
+15,966187,Facundo Almada,Club Puebla,Mexico LigaMX Apertura,2026,1530,67.1,1000,1000,8,0.8,275,27.5,0.9354295938802981
+16,155776,Luis Cangá,Universidad Católica del Ecuador,Ecuador LigaPro,2026,3196,67.0,1000,1000,3,0.3,195,19.5,0.9354295938802981
+17,980391,Diego Hernández,Al-Shorta,Colombia Primera A Apertura,2026,1454,66.7,1000,1000,0,0.0,99,9.9,0.9354295938802981
+18,797020,Fernando Alarcón,Instituto De Córdoba,Argentina Liga Profesional,2026,2483,66.4,1000,1000,2,0.2,104,10.4,0.9354295938802981
+19,1485232,Julián Bazán,New York Red Bulls,MLS,2026,1556,66.2,1000,1000,0,0.0,111,11.1,0.9354295938802981
+20,965873,Ronny Biojo,Mushuc Runa SC,Ecuador LigaPro,2026,1723,66.0,1000,1000,0,0.0,95,9.5,0.9354295938802981
+21,805134,Saúl Salcedo,Newell's Old Boys,Argentina Liga Profesional,2026,1260,65.0,1000,1000,17,1.7,189,18.9,0.9354295938802981
+22,360396,Yerry Mina,Cagliari,Serie A,25/26,2153,64.8,1000,1000,26,2.6,173,17.3,0.9354295938802981
+23,1017460,Marco Di Cesare,Racing Club,Argentina Liga Profesional,2026,1359,64.8,1000,1000,0,0.0,83,8.3,0.9354295938802981
+24,1066559,Renzo Giampaoli,Gimnasia y Esgrima,Argentina Liga Profesional,2026,1781,64.6,1000,1000,3,0.3,91,9.1,0.9354295938802981
+25,1516324,Mariano Troilo,Parma,Serie A,25/26,1636,62.8,1000,1000,5,0.5,57,5.7,0.9354295938802981
+26,931705,Willer Ditta,Cruz Azul,Mexico LigaMX Clausura,25/26,1980,61.8,1000,1000,0,0.0,8,0.8,0.9354295938802981
+27,805132,Juan Escobar,Melgar,Peru Liga 1,2026,2369,61.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+28,1035650,Efraín Morales,CF Montréal,MLS,2026,1593,61.1,1000,1000,0,0.0,3,0.3,0.9354295938802981
+29,339909,Guillermo Maripán,Internacional,Serie A,25/26,2151,59.7,1000,1000,24,2.4,78,7.8,0.9354295938802981
+30,993479,Juan Fedorco,CA Independiente,Argentina Liga Profesional,2026,1303,59.4,1000,1000,22,2.2,125,12.5,0.9354295938802981
+31,1117101,Román Riquelme,CA Talleres,Argentina Liga Profesional,2026,2283,59.2,1000,1000,3,0.3,41,4.1,0.9354295938802981
+32,915162,Sergio Barreto,CF Pachuca,Mexico LigaMX Clausura,25/26,1794,58.4,1000,1000,0,0.0,2,0.2,0.9354295938802981
+33,986451,Benjamín Gazzolo,Coquimbo Unido,Chile Primera Division,2026,2158,58.4,1000,1000,0,0.0,1,0.1,0.9354295938802981
+34,339447,Fabián Balbuena,Grêmio,Brasileirão Série A,2026,997,57.6,1000,1000,5,0.5,46,4.6,0.9354295938802981
+35,937863,Richard Mina,LDU,Ecuador LigaPro,2026,1201,57.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+36,873189,Juan Foyth,Villarreal,La Liga,25/26,936,56.3,1000,1000,55,5.5,129,12.9,0.9354295938802981
+37,978014,Mathías Laborda,Vancouver Whitecaps,MLS,2026,2649,55.6,1000,1000,0,0.0,9,0.9,0.9354295938802981
+38,989201,Damián Fernández,Defensa y Justicia,Argentina Liga Profesional,2026,2289,55.6,1000,1000,1,0.1,23,2.3,0.9354295938802981
+39,1496360,Matías Moreno,Venezia,La Liga,25/26,2266,54.8,1000,1000,0,0.0,7,0.7,0.9354295938802981
+40,1392241,Juan Pablo Ludueña,Club Atlético Unión de Santa Fe,Argentina Liga Profesional,2026,2853,54.3,1000,1000,0,0.0,4,0.4,0.9354295938802981
+41,1096236,Renzo Malanca,Banfield,Chile Primera Division,2026,855,53.7,1000,1000,0,0.0,0,0.0,0.9354295938802981
+42,966299,Teo Quintero,Sparta Rotterdam,Eredivisie,25/26,2475,53.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+43,981010,Enzo Ferrario,Audax Italiano,Chile Primera Division,2026,2138,51.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+44,974309,Yesid Díaz,Fortaleza FC,Colombia Primera A Apertura,2026,3360,49.0,1000,1000,0,0.0,2,0.2,0.9354295938802981
+45,248125,Lisandro Magallán,Vélez Sarsfield,Argentina Liga Profesional,2026,2637,48.4,1000,1000,0,0.0,3,0.3,0.9354295938802981
+46,879962,Franco Pardo,Santos Laguna,Mexico LigaMX Apertura,2026,1418,48.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+47,325355,José María Giménez,Deportivo de A Coruña,La Liga,25/26,1177,48.0,1000,1000,3,0.3,14,1.4,0.9354295938802981
+48,874985,Renzo Garcés,Alianza Lima,Peru Liga 1,2026,2718,47.9,1000,1000,0,0.0,0,0.0,0.9354295938802981
+49,819088,Branco Ampuero,Universidad Católica,Chile Primera Division,2026,2106,47.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+50,1017921,Carlos Vivas,Internacional de Bogotá,Colombia Primera A Apertura,2026,2836,47.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+51,1018464,Sheyko Studer,Independiente Rivadavia,Argentina Liga Profesional,2026,2097,46.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+52,1390864,Mateo Burdisso,Aucas,Ecuador LigaPro,2026,2068,46.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+53,221148,Stefan Medina,CF Monterrey,Mexico LigaMX Clausura,25/26,610,46.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+54,1211955,Andy Velasco,Independiente del Valle,Ecuador LigaPro,2026,1006,46.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+55,1102039,John Jiménez,Macará,Ecuador LigaPro,2026,1149,45.7,1000,1000,0,0.0,2,0.2,0.9354295938802981
+56,1392092,Sebastián Boselli,Getafe,La Liga,26/27,522,45.4,1000,1000,151,15.1,222,22.2,0.9354295938802981
+57,960094,Jorge Cardona,Once Caldas,Colombia Primera A Apertura,2026,3083,44.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+58,1095279,Ronaldo De Jesus,CA Lanús,Argentina Liga Profesional,2026,1498,44.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+59,2039907,Maizon Rodriguez,FC Krasnodar,Argentina Liga Profesional,2026,2001,44.1,1000,1000,0,0.0,1,0.1,0.9354295938802981
+60,895327,Kevin Mac Allister,Royale Union Saint-Gilloise,Belgian Pro League,25/26,2930,43.5,1000,1000,1,0.1,12,1.2,0.9354295938802981
+61,1512395,Jhair Soto,Asociación Deportiva Tarma,Peru Liga 1,2026,1748,43.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+62,895336,Alejandro Maciel,Central Córdoba,Argentina Liga Profesional,2026,2512,42.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+63,883922,Ignacio Vazquez,Club Atlético Platense,Argentina Liga Profesional,2026,1800,42.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+64,1478247,Keimer Sandoval,Deportivo Cali,Colombia Primera A Apertura,2026,957,42.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+65,1894554,Thiago Silvero,Vélez Sarsfield,Argentina Liga Profesional,2026,1680,41.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+66,2476027,Agustin Resch,Houston Dynamo,MLS,2026,2127,41.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+67,819106,Kevin Balanta,Independiente Santa Fe,Mexico LigaMX Clausura,25/26,1068,40.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+68,220833,Gustavo Gómez,Palmeiras,Brasileirão Série A,2026,2683,40.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+69,989402,John Ontaneda,Rionegro Águilas Doradas,Colombia Primera A Apertura,2026,1600,39.7,1000,1000,0,0.0,0,0.0,0.9354295938802981
+70,2205975,Neider Parra,Atlético Nacional,Colombia Primera A Apertura,2026,1736,39.4,1000,1000,0,0.0,0,0.0,0.9354295938802981
+71,1117066,Kevin Mantilla,Independiente Medellín,Colombia Primera A Apertura,2026,1626,38.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+72,981341,Franco Calderón,CA Independiente,Chile Primera Division,2026,919,38.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+73,824157,Leonel Mosevich,Instituto De Córdoba,Argentina Liga Profesional,2026,2970,38.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+74,896783,Sebastián Valdez,CA Independiente,Argentina Liga Profesional,2026,2082,37.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+75,875402,Alan Javier Franco,Tigres UANL,Mexico LigaMX Apertura,2026,1136,37.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+76,940699,Adonis Frías,Atlas FC,Mexico LigaMX Apertura,2026,847,36.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+77,2048634,Ignacio Ovando,Rosario Central,Argentina Liga Profesional,2026,2812,36.7,1000,1000,0,0.0,0,0.0,0.9354295938802981
+78,925173,Juan Felipe Aguirre,Athletico,Brasileirão Série A,2026,2615,36.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+79,355872,Jesús Murillo,FC Juárez,Mexico LigaMX Clausura,25/26,1205,36.4,1000,1000,0,0.0,0,0.0,0.9354295938802981
+80,358914,Emanuel Mammana,Vélez Sarsfield,Argentina Liga Profesional,2026,1742,36.4,1000,1000,0,0.0,0,0.0,0.9354295938802981
+81,881848,Félix Torres,Internacional,Brasileirão Série A,2026,1452,36.1,1000,1000,0,0.0,3,0.3,0.9354295938802981
+82,1112908,Alan Saldivia,Vasco da Gama,Brasileirão Série A,2026,1601,35.4,1000,1000,0,0.0,5,0.5,0.9354295938802981
+83,1464929,Iván Román,Colo-Colo,Chile Primera Division,2026,581,35.4,1000,1000,0,0.0,0,0.0,0.9354295938802981
+84,590324,Benjamin Kuscevic,Toronto FC,MLS,2026,1580,35.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+85,873645,Agustin Gomez,Deportivo Garcilaso,Peru Liga 1,2026,3043,35.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+86,905614,José Ortiz,Atlético Bucaramanga,Colombia Primera A Apertura,2026,3510,34.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+87,977676,Léo Realpe,Famalicão,Liga Portugal,25/26,1710,32.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+88,1139961,Carlos Garcés,LA Galaxy,MLS,2026,1241,31.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+89,931708,Andres Reyes,Atlético Nacional,Colombia Primera A Apertura,2026,1053,31.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+90,831012,Nicolás Ramírez,Universidad de Chile,Chile Primera Division,2026,2239,31.4,1000,1000,0,0.0,0,0.0,0.9354295938802981
+91,877400,Facundo Mallo,Rosario Central,Argentina Liga Profesional,2026,937,29.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+92,896073,Nahuel Tenaglia,Deportivo Alavés,La Liga,25/26,3239,29.4,1000,1000,0,0.0,0,0.0,0.9354295938802981
+93,1116611,Juan Mera,Deportes Tolima,Colombia Primera A Apertura,2026,1442,28.9,1000,1000,0,0.0,0,0.0,0.9354295938802981
+94,875088,Iván Villalba,Independiente Rivadavia,Argentina Liga Profesional,2026,2229,28.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+95,980477,Bryan Caicedo,Libertad FC,Ecuador LigaPro,2026,2502,28.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+96,892450,Alan Robledo,O'Higgins,Chile Primera Division,2026,1905,28.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+97,839095,Carlos Cuesta,Vasco da Gama,Brasileirão Série A,2026,1372,28.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+98,1467898,Jefferson Díaz,Minnesota United,MLS,2026,2451,28.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+99,1154919,Tomás Jacob,Atlanta United,MLS,2026,2534,26.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+100,1478219,Jan Ángulo,Deportes Tolima,Colombia Primera A Apertura,2026,2920,25.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+101,947332,Léyser Chaverra,Deportivo Cali,Colombia Primera A Apertura,2026,2972,25.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+102,982821,Andrés Llinás,Millonarios,Colombia Primera A Apertura,2026,1980,24.9,1000,1000,0,0.0,0,0.0,0.9354295938802981
+103,924889,Sebastián Cáceres,Celta Vigo,Mexico LigaMX Clausura,25/26,1092,24.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+104,1003014,Kevin Lomónaco,Elche,Argentina Liga Profesional,2026,1846,23.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+105,1109883,Alex Rangel,Barcelona SC Guayaquil,Ecuador LigaPro,2026,1980,22.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+106,1018571,Estalin Segura,Emelec,Ecuador LigaPro,2026,1684,22.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+107,1175008,Juan Guevara,Club León,Mexico LigaMX Apertura,2026,1515,22.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+108,1086284,Matías Lazo,Melgar,Peru Liga 1,2026,2742,21.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+109,846308,Santiago Bueno,Club América,Premier League,25/26,2553,20.9,1000,1000,0,0.0,0,0.0,0.9354295938802981
+110,839734,Jhohan Romaña,Club León,Mexico LigaMX Apertura,2026,1506,20.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+111,1129429,Brayan Ceballos,CF Montréal,MLS,2026,1030,20.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+112,874984,Gianfranco Chávez,Alianza Lima,Peru Liga 1,2026,1331,19.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+113,1067320,Cristian Castro,Metz,Liga Portugal,25/26,2165,19.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+114,888848,Alexis Maldonado,Club Atlético Belgrano,Argentina Liga Profesional,2026,2076,19.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+115,805079,Maximiliano Falcón,Inter Miami CF,MLS,2026,1487,19.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+116,1467139,Francisco Petrasso,Rio Ave,Liga Portugal,25/26,1457,18.6,1000,1000,0,0.0,0,0.0,0.9354295938802981
+117,1014795,Jonathan Villagra,Colo-Colo,Chile Primera Division,2026,2376,16.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+118,2421111,Jonathan Lovera,Jaguares de Córdoba,Colombia Primera A Apertura,2026,1349,16.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+119,1113113,Lucas Abascia,Querétaro FC,Mexico LigaMX Clausura,25/26,1440,16.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+120,986496,Daniel González,Universidad Católica,Chile Primera Division,2026,968,15.9,1000,1000,0,0.0,0,0.0,0.9354295938802981
+121,1602863,Simon Garcia,Rio Ave,Colombia Primera A Apertura,2026,1627,15.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+122,1462241,Santiago Fernandez,CA Talleres,Argentina Liga Profesional,2026,1624,14.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+123,874084,Rodrigo Schlegel,No team,Mexico LigaMX Clausura,25/26,1620,12.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+124,923000,Bruno Méndez,CD Toluca,Mexico LigaMX Apertura,2026,1246,12.7,1000,1000,0,0.0,0,0.0,0.9354295938802981
+125,869993,Eddie Segura,Los Angeles FC,MLS,2026,2590,12.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+126,895342,Leonardo Morales,Club Atlético Belgrano,Argentina Liga Profesional,2026,2991,9.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+127,2202294,Jeferson Medina,Fortaleza FC,Colombia Primera A Apertura,2026,919,9.3,1000,1000,0,0.0,0,0.0,0.9354295938802981
+128,1170640,César Inga,Universitario de Deportes,Peru Liga 1,2026,2313,9.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+129,1174986,Daniel Rivera,Junior Barranquilla,Colombia Primera A Apertura,2026,2161,9.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+130,1014835,Yerson Mosquera,Wolverhampton,Premier League,25/26,2142,9.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+131,877584,Gustavo Vallecilla,Barcelona SC Guayaquil,Ecuador LigaPro,2026,1618,8.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+132,941402,Renzo Orihuela,Sarmiento,Argentina Liga Profesional,2026,1767,7.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+133,1495656,Luis Gustavino,Aucas,Ecuador LigaPro,2026,3008,7.7,1000,1000,0,0.0,0,0.0,0.9354295938802981
+134,882658,Jean Carlos Pestaña,Junior Barranquilla,Colombia Primera A Apertura,2026,1462,7.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+135,974512,Carlos Terán,Athletico,Brasileirão Série A,2026,1114,6.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+136,973564,Nicolás Capaldo,Hamburger SV,Bundesliga,25/26,2009,4.9,1000,1000,0,0.0,0,0.0,0.9354295938802981
+137,1190570,Nicolas Capraro,Barracas Central,Argentina Liga Profesional,2026,1452,4.8,1000,1000,0,0.0,0,0.0,0.9354295938802981
+138,1177545,Leonard Costa,Independiente Rivadavia,Argentina Liga Profesional,2026,2262,4.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+139,1106584,Gonzalo Luján,Inter Miami CF,MLS,2026,1742,4.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+140,875564,Augusto Aguirre,Deportes Limache,Chile Primera Division,2026,2700,3.5,1000,1000,0,0.0,0,0.0,0.9354295938802981
+141,1110285,Facundo Miño,Deportivo Riestra,Argentina Liga Profesional,2026,1933,3.2,1000,1000,0,0.0,0,0.0,0.9354295938802981
+142,997239,Guzmán Rodríguez,Red Bull Bragantino,Brasileirão Série A,2026,945,2.0,1000,1000,0,0.0,0,0.0,0.9354295938802981
+143,1485140,Ariel Aguas,Leones del Norte,Ecuador LigaPro,2026,1085,0.1,1000,1000,0,0.0,0,0.0,0.9354295938802981
+,1023053,Lucas Ferreira,Club Atlético Peñarol,Uruguay Primera Division,2026,2879,,1000,219,0,0.0,0,0.0,0.9354295938802981
+,1177665,Eduardo Agüero,Montevideo City Torque,Uruguay Primera Division,2026,2736,,1000,219,0,0.0,0,0.0,0.9354295938802981
+,1104158,Ignacio Rodríguez,Central Español,Uruguay Primera Division,2026,2520,,1000,219,0,0.0,0,0.0,0.9354295938802981
+,1091378,Ramiro Brazionis,Racing de Montevideo,Uruguay Primera Division,2026,2327,,1000,219,0,0.0,0,0.0,0.9354295938802981
+,2458812,Angel Morosini,Juventud de Las Piedras,Uruguay Primera Division,2026,1800,,1000,219,0,0.0,0,0.0,0.9354295938802981
+,1485243,Mateo Rivero,Boston River,Uruguay Primera Division,2026,1505,,1000,219,0,0.0,0,0.0,0.9354295938802981
+,846544,Emanuel Gularte,Sporting Gijón,Uruguay Primera Division,2026,879,,1000,219,0,0.0,0,0.0,0.9354295938802981
+,1199283,Nahuel Herrera,Club Atlético Peñarol,Uruguay Primera Division,2026,1096,,1000,219,0,0.0,0,0.0,0.9354295938802981

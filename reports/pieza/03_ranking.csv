@@ -1,0 +1,27 @@
+﻿puesto,estado,jugador,club,liga,edad,nacionalidad,pie,valor_eur,contrato,minutos_liga,score_en_su_liga,coef_liga,score,notas
+1*,excluido_scouting,Gastón Ávila,Rosario Central,Argentina Liga Profesional,25.0,ARG,Left,3400000.0,,2429.0,98.5,0.81,79.8,zurdo (Boca ya tiene centrales zurdos: Costa y Pellegrino)
+1,candidato,Alan Barrionuevo,Tigre,Argentina Liga Profesional,29.0,ARG,Right,1900000.0,2027-12-31,2745.0,96.1,0.81,77.8,
+2*,excluido_scouting,Nicolás Zalazar,Aldosivi,Argentina Liga Profesional,29.0,ARG,Right,825000.0,2026-12-31,1808.0,94.2,0.81,76.3,descendió con Aldosivi
+2*,excluido_scouting,Bruno Cabrera,Newell's Old Boys,Argentina Liga Profesional,29.0,ARG,Right,720000.0,2028-12-31,1184.0,94.1,0.81,76.2,"pocos minutos; visto en Newell's, no convenció; 1184 min en su liga principal"
+2,candidato,Francisco Álvarez,Argentinos Juniors,Argentina Liga Profesional,26.0,ARG,Right,5300000.0,2029-12-31,3100.0,92.3,0.81,74.8,
+3,candidato,Federico Pereira,CD Toluca,Mexico LigaMX Apertura,26.0,URY,Right,6300000.0,2028-06-30,1395.0,99.7,0.75,74.8,1395 min en su liga principal | nacionalidad no verificada (wikidata_without_citizenship) | jugó en 2 competiciones (métricas solo de la principal)
+4,candidato,Clever Ferreira,Atlético Tucumán,Argentina Liga Profesional,23.0,PRY,Right,2600000.0,2026-12-31,2003.0,90.3,0.81,73.1,nacionalidad no verificada (wikidata_without_citizenship)
+5,candidato,Manuel Capasso,Atlas FC,Mexico LigaMX Clausura,30.0,ARG,Right,570000.0,2028-12-31,1710.0,96.4,0.75,72.3,jugó en 2 competiciones (métricas solo de la principal)
+6,candidato,Jackson Porozo,Club Tijuana,Mexico LigaMX Apertura,26.0,ECU,Right,2600000.0,2027-06-30,1440.0,95.4,0.75,71.6,1440 min en su liga principal | jugó en 2 competiciones (métricas solo de la principal) | fecha de nacimiento en conflicto (Wikidata 2000-08-04)
+6*,excluido_scouting,Mateo Carabajal,Independiente del Valle,Ecuador LigaPro,29.0,ARG,Left,815000.0,2027-12-31,2407.0,96.8,0.74,71.6,zurdo (Boca ya tiene centrales zurdos: Costa y Pellegrino)
+7*,excluido_scouting,Lucas Martínez Quarta,River Plate,Argentina Liga Profesional,30.0,ARG,Right,3400000.0,2028-12-31,2921.0,87.1,0.81,70.6,es de River
+7,candidato,Anderson Angulo,Deportes Tolima,Colombia Primera A Apertura,30.0,COL,Right,525000.0,,2085.0,94.8,0.74,70.2,fecha de nacimiento en conflicto (Wikidata 1996-07-01)
+8,candidato,Kevin Jappert,Barracas Central,Argentina Liga Profesional,22.0,ARG,Right,3000000.0,2026-12-31,1528.0,86.5,0.81,70.1,nacionalidad no verificada (wikidata_without_citizenship)
+9,candidato,Jermein Peña,Junior Barranquilla,Colombia Primera A Apertura,27.0,COL,Right,935000.0,2029-12-31,2842.0,94.4,0.74,69.9,
+10*,excluido_scouting,Juan Ignacio Díaz,Universidad Católica,Chile Primera Division,28.0,ARG,Left,595000.0,2026-12-31,1535.0,97.6,0.71,69.3,zurdo (Boca ya tiene centrales zurdos: Costa y Pellegrino)
+10,candidato,Nahuel Ferraresi,Botafogo,Brasileirão Série A,28.0,VEN,Right,4200000.0,2026-12-31,2477.0,83.2,0.83,69.1,nacionalidad no verificada (sofascore_only)
+11,candidato,Santiago Núñez,Estudiantes de La Plata,Argentina Liga Profesional,26.0,ARG,Right,1900000.0,2028-12-31,1573.0,85.2,0.81,69.0,
+12,candidato,Danilo Arboleda,San Lorenzo,Argentina Liga Profesional,31.0,COL,Right,720000.0,2028-12-31,2545.0,84.8,0.81,68.7,
+13*,excluido_scouting,Felipe Sánchez,Santos Laguna,Mexico LigaMX Apertura,22.0,ARG,Left,835000.0,2027-06-30,1530.0,91.4,0.75,68.6,zurdo (Boca ya tiene centrales zurdos: Costa y Pellegrino)
+13*,excluido_scouting,Paulo Díaz,Atlanta United,MLS,32.0,CHL,Right,2100000.0,2028-06-30,919.0,91.5,0.75,68.6,ex River; 919 min en su liga principal | jugó en 2 competiciones (métricas solo de la principal)
+13,candidato,Stiven Barreiro,Millonarios,Colombia Primera A Apertura,32.0,COL,Right,1500000.0,2028-06-30,1958.0,91.9,0.74,68.0,jugó en 2 competiciones (métricas solo de la principal)
+14,candidato,Moises Mosquera,Sporting Kansas City,Mexico LigaMX Clausura,25.0,COL,Right,2800000.0,2031-06-30,1188.0,90.4,0.75,67.8,1188 min en su liga principal | jugó en 2 competiciones (métricas solo de la principal) | club actual distinto: Sporting Kansas City
+14*,excluido_scouting,Alexander Barboza,Palmeiras,Brasileirão Série A,31.0,"ARG,URY",Left,4700000.0,2028-12-31,2080.0,81.7,0.83,67.8,zurdo (Boca ya tiene centrales zurdos: Costa y Pellegrino)
+15,candidato,Facundo Almada,Club Puebla,Mexico LigaMX Apertura,28.0,ARG,Right,1400000.0,,1530.0,89.4,0.75,67.1,jugó en 2 competiciones (métricas solo de la principal)
+Ref.,referencia,Lautaro Di Lollo,Boca Juniors,Argentina Liga Profesional,22.0,ARG,Right,7200000.0,2029-12-31,2682.0,87.8,0.81,71.1,
+68,candidato,Gustavo Gómez,Palmeiras,Brasileirão Série A,33.0,PRY,Right,3300000.0,2030-12-31,2683.0,48.5,0.83,40.3,mención del autor: Por el común de la gente es el ideal; es el nombre que siempre suena

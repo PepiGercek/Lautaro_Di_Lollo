@@ -1,0 +1,128 @@
+# Parte 4 de la pieza "¿Quién reemplaza a Di Lollo?": la selección del autor.
+#
+# Los datos sugieren los 15 primeros del ranking (CSV del 15/12/2026). Para cada uno completá:
+#   decision      = "elegido"  -> tiene radar vs. Di Lollo (parte 5) y se nombra en la pieza
+#                   "excluido" -> no tiene radar; su justificación puede ir en una imagen de descartes
+#                   "mencion"  -> sin radar; fila de referencia en la tabla y párrafo en conclusiones
+#                   ""         -> sin decidir todavía
+#   justificacion = tu texto (obligatorio si decision = "excluido"). No lo completa el código.
+#
+# sofascore_id identifica al jugador; nombre, club y liga son solo para leer el archivo.
+# Si el ranking cambia (nuevo CSV), revisar que los puestos sigan coincidiendo.
+# Para sumar a alguien fuera de los 15, agregá otro bloque [[jugador]] con su sofascore_id.
+
+[contexto]
+objetivo = "Tiene que ser el central titular de Boca"     # texto del autor, para la intro y las conclusiones
+
+[[jugador]]
+puesto = 1
+nombre = "Alan Barrionuevo"            # Tigre · Argentina
+sofascore_id = 1110289
+decision = "excluido"
+justificacion = "Termino 10mo en su zona"
+
+[[jugador]]
+puesto = 2
+nombre = "Francisco Álvarez"           # Argentinos Juniors · Argentina
+sofascore_id = 871788
+decision = "elegido"
+justificacion = ""
+
+[[jugador]]
+puesto = 3
+nombre = "Federico Pereira"            # CD Toluca · México
+sofascore_id = 982552
+decision = "elegido"
+justificacion = ""
+
+[[jugador]]
+puesto = 4
+nombre = "Clever Ferreira"             # Atlético Tucumán · Argentina
+sofascore_id = 1807930
+decision = "elegido"
+justificacion = "Termino 11 en su zona"
+
+[[jugador]]
+puesto = 5
+nombre = "Manuel Capasso"              # Atlas FC · México
+sofascore_id = 940611
+decision = "excluido"
+justificacion = "30 años, no rindio en Argentina"
+
+[[jugador]]
+puesto = 6
+nombre = "Jackson Porozo"              # Club Tijuana · México
+sofascore_id = 978518
+decision = "elegido"
+justificacion = ""
+
+[[jugador]]
+puesto = 7
+nombre = "Anderson Angulo"             # Deportes Tolima · Colombia
+sofascore_id = 925127
+decision = "excluido"
+justificacion = "30 años, juega en Colombia"
+
+[[jugador]]
+puesto = 8
+nombre = "Kevin Jappert"               # Barracas Central · Argentina
+sofascore_id = 1218007
+decision = "elegido"
+justificacion = ""
+
+[[jugador]]
+puesto = 9
+nombre = "Jermein Peña"                # Junior Barranquilla · Colombia
+sofascore_id = 995299
+decision = "excluido"
+justificacion = "Liga de Colombia, no destaca"
+
+[[jugador]]
+puesto = 10
+nombre = "Nahuel Ferraresi"            # Botafogo · Brasil
+sofascore_id = 881215
+decision = "elegido"
+justificacion = ""
+
+[[jugador]]
+puesto = 11
+nombre = "Santiago Núñez"              # Estudiantes de La Plata · Argentina
+sofascore_id = 1161819
+decision = "elegido"
+justificacion = ""
+
+[[jugador]]
+puesto = 12
+nombre = "Danilo Arboleda"             # San Lorenzo · Argentina
+sofascore_id = 819093
+decision = "excluido"
+justificacion = "31, en San Lorenzo, paso previo por Banfield, no destaca"
+
+[[jugador]]
+puesto = 13
+nombre = "Stiven Barreiro"             # Millonarios · Colombia
+sofascore_id = 286231
+decision = "excluido"
+justificacion = "32 años, en Colombia"
+
+[[jugador]]
+puesto = 14
+nombre = "Moises Mosquera"             # Sporting Kansas City (liga en el CSV: México) · nota (n) en la tabla
+sofascore_id = 1066212
+decision = "elegido"
+justificacion = ""
+
+[[jugador]]
+puesto = 15
+nombre = "Facundo Almada"              # Club Puebla · México
+sofascore_id = 966187
+decision = "excluido"
+justificacion = "En Rosario Central no destaco, mide 1,80mts"
+
+# Fuera de los 15: el nombre que siempre suena. Sin radar.
+[[jugador]]
+puesto = 68
+nombre = "Gustavo Gómez"               # Palmeiras · Brasil
+sofascore_id = 220833
+decision = "mencion"
+justificacion = "Por el común de la gente es el ideal; es el nombre que siempre suena"
